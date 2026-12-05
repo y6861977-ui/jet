@@ -8,6 +8,12 @@ happens in Russia, Iran and plenty of other places. So I wrote jet: it's
 npm-compatible, it's a single small binary with no Node needed, and it's built
 to survive a bad connection instead of giving up on it.
 
+<p align="center"><img src="docs/demo.svg" width="860" alt="jet install dayjs while the npm registry is unreachable: jet notices, checks the mirrors, switches to the fastest working one and finishes the install"></p>
+
+Real output of `jet install dayjs` with the registry pointed at a dead address
+(`jet set registry http://127.0.0.1:9`) to simulate a block. Two long lines are trimmed (…).
+Website: [jet.kim](https://jet.kim)
+
 ## What it does
 
 - **Switches mirrors automatically** when a registry is blocked or unreachable.
