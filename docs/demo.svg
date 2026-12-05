@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 412" width="860" height="412" role="img" aria-label="jet install dayjs while the configured npm registry is unreachable: jet detects the failure, checks the mirrors, switches to the fastest working one and finishes the install, verifying the tarball against its sha512.">
+<style>
+text{font:13.5px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;fill:#c9d1d9;white-space:pre}
+.r{fill:#ff7b72}.g{fill:#3fb950}.d{fill:#8b949e}.b{fill:#e6edf3;font-weight:700}.y{fill:#e3b341}
+</style>
+<rect width="860" height="412" rx="10" fill="#0d1117"/>
+<rect width="860" height="34" rx="10" fill="#161b22"/><rect y="24" width="860" height="10" fill="#161b22"/>
+<circle cx="22" cy="17" r="6" fill="#ff5f57"/><circle cx="42" cy="17" r="6" fill="#febc2e"/><circle cx="62" cy="17" r="6" fill="#28c840"/>
+<text x="430" y="22" text-anchor="middle" class="d" style="font-size:12px">~/my-app — registry unreachable</text>
+<clipPath id="type"><rect x="36.8" y="46" height="22" width="0"><animate attributeName="width" calcMode="discrete" values="0;0;8.15;16.3;24.450000000000003;32.6;40.75;48.900000000000006;57.050000000000004;65.2;73.35000000000001;81.5;89.65;97.80000000000001;105.95;114.10000000000001;122.25;130.4;138.55;0;0" keyTimes="0.0000;0.0571;0.0621;0.0671;0.0721;0.0771;0.0821;0.0871;0.0921;0.0971;0.1021;0.1071;0.1121;0.1171;0.1221;0.1271;0.1321;0.1371;0.1421;0.9571;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+<text x="20" y="62"><tspan class="g">$ </tspan></text>
+<text x="36.8" y="62" clip-path="url(#type)">jet install dayjs</text>
+<text x="20" y="102" opacity="0"><tspan class="b">◆ Install — dayjs@latest</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1850;0.1857;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="122" opacity="0"><tspan class="d">  → Resolving dependencies...</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1993;0.2000;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="142" opacity="0"><tspan class="d">  → </tspan><tspan class="r">Registry http://127.0.0.1:9 is not responding</tspan><tspan class="d"> (curl: (7) Failed to connect …)</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2636;0.2643;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="162" opacity="0"><tspan>  → Looking for a working mirror (checking all, picking the fastest)...</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2850;0.2857;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="182" opacity="0"><tspan>  → Trying mirror: </tspan><tspan class="y">Tencent Alternative</tspan><tspan class="d"> (http://mirrors.tencent.com/npm) — 183 ms</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3350;0.3357;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="202" opacity="0"><tspan class="d">  → Resolving dependencies...</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3493;0.3500;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="222" opacity="0"><tspan class="d">  → Downloading and unpacking...</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3707;0.3714;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="242" opacity="0"><tspan class="g">  → Switched to mirror: </tspan><tspan>Tencent Alternative (http://mirrors.tencent.com/npm)</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3921;0.3929;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="262" opacity="0"><tspan class="y">  → Warning: http://mirrors.tencent.com/npm works over HTTP only — the connection is unencrypted …</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4029;0.4036;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="282" opacity="0"><tspan class="d">    Tarball integrity is still checked against the sha512 from the packument.</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4029;0.4036;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="302" opacity="0"><tspan>  → In package.json: "dayjs": "^1.11.23"</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4136;0.4143;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="342" opacity="0"><tspan class="g">✓ Done</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4529;0.4536;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="362" opacity="0"><tspan>  installed  1</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4614;0.4621;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="20" y="382" opacity="0"><tspan>  tarballs   downloaded 1, from cache 0</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4700;0.4707;0.9571;1" dur="14s" repeatCount="indefinite"/></text>
+</svg>
